@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="#-the-problem"><img src="https://img.shields.io/badge/Track_2-AI_for_Connection_%26_Wellbeing-8ecae6?style=for-the-badge&labelColor=1a1b2e" alt="Track 2 — AI for Connection & Wellbeing" /></a>
+  <a href="#-the-problem"><img src="https://img.shields.io/badge/Theme_3-Healthcare-8ecae6?style=for-the-badge&labelColor=1a1b2e" alt="Theme 3 — Healthcare" /></a>
   <a href="#-tech-stack"><img src="https://img.shields.io/badge/Next.js_16-black?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js 16" /></a>
   <a href="#-ai-architecture"><img src="https://img.shields.io/badge/Gemini_3.6_Flash-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini 3.6 Flash" /></a>
   <a href="#-ai-architecture"><img src="https://img.shields.io/badge/LangGraph_JS-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph JS" /></a>
@@ -512,13 +512,13 @@ EmoLens is grounded in peer-reviewed clinical research:
 - **Body-First Emotional Awareness** — Clinical interoception research (2025–2026) establishing somatic pathways for alexithymic individuals
 - **Alexithymia Prevalence** — Cambridge Research (2024): ~50% of autistic individuals experience alexithymia vs. ~10% in the general population
 - **TAII Framework** — Technology-Aided Instruction and Intervention systematic review for neurodivergent populations
-- **Neurodiversity-Affirming Design** — Participatory co-design methodology following IncludAI criteria
+- **Neurodiversity-Affirming Design** — Participatory co-design methodology following Fund My Crazy by Google criteria
 
 ---
 
 ## Hackathon
 
-**EmoLens** is built for **IncludAI — The Neurodiversity Hackathon 2026**, Track 2: AI for Connection & Wellbeing.
+**EmoLens** is built for **Fund My Crazy by Google**, Theme 3: Healthcare.
 
 Every design decision, from the body-first interaction model to the sensory-safe animations, was made with neurodivergent users at the center — not as an afterthought, but as the foundation.
 
